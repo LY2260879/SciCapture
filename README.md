@@ -45,3 +45,8 @@ Requires Chrome or Edge based on Chromium 140 or later. The download is free and
 - An online PDF may require site permission. You can also download a PDF that you have access to and open it locally.
 
 Use [GitHub Issues](https://github.com/LY2260879/SciCapture/issues) for feedback and bug reports. SciCapture's original work is distributed under the [SciCapture Free Use License v1.0](LICENSE). Paid redistribution requires prior written permission. [Third-party licenses](THIRD_PARTY_NOTICES.md) continue to apply.
+
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=LY2260879/SciCapture&type=Date)](https://www.star-history.com/#LY2260879/SciCapture&Date)
+
